@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trysovavai.com/sitemap.xml

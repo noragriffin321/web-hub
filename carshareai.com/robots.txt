@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://carshareai.com/sitemap.xml

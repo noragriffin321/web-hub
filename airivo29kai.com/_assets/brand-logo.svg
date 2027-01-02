@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 227 62" width="227" height="62" aria-label="Airivo">
+<path fill="#ed1018" d="M0 56 32 8h17L18 56zm26 0 23-35 13 35H46l-4-12-8 12z"/>
+<g fill="#090909" transform="skewX(-11)">
+<path d="M82 20h13v36H82zm19 0h13v6q4-8 14-7v13q-14-1-14 11v13h-13zm31 0h13v36h-13zm16 0h14l7 22 7-22h13l-14 36h-14z"/>
+<path fill-rule="evenodd" d="M206 19a20 19 0 1 1 0 38 20 19 0 1 1 0-38m0 10a7 9 0 1 0 0 18 7 9 0 1 0 0-18"/>
+<circle cx="88.5" cy="9" r="7"/><circle cx="138.5" cy="9" r="7"/></g></svg>
